@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskChef</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>TaskChef</h1>
+
+  <h3>Add Task</h3>
+  <input id="taskId" type="number" placeholder="ID">
+  <input id="taskTitle" placeholder="Title">
+  <input id="taskTags" placeholder="Tags (comma separated)">
+  <input id="taskPriority" type="number" placeholder="Priority (1-5)" min="1" max="5">
+  <input id="taskTime" type="number" placeholder="Time (mins)" min="1">
+  <button onclick="addTask()">Add</button>
+
+  <h3>Tasks</h3>
+  <div id="tasks"></div>
+
+  <div class="dashboard">
+    <div class="card"><h3>Total Tasks</h3><p id="totalTasks">0</p></div>
+    <div class="card"><h3>Completed</h3><p id="completedTasks">0</p></div>
+    <div class="card"><h3>Pending</h3><p id="pendingTasks">0</p></div>
+    <div class="card"><h3>Avg Priority</h3><p id="avgPriority">0</p></div>
+    <div class="card"><h3>Streak</h3><p id="streak">0</p></div>
+    <div class="card"><h3>Time Left</h3><p id="timeLeft">0 mins</p></div>
+  </div>
+
+  <!-- Chart Section -->
+  <div class="chart-container">
+    <canvas id="taskChart" width="150" height="150"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

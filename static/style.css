@@ -1,0 +1,89 @@
+body { 
+  font-family: Arial, sans-serif; 
+  margin: 30px; 
+  background: #f8fafc; 
+  color: #333; 
+}
+
+h1 { 
+  color: #334155; 
+  text-align: center; 
+  margin-bottom: 20px; 
+}
+
+input, button { 
+  padding: 8px; 
+  margin: 4px; 
+  border-radius: 5px; 
+  border: 1px solid #cbd5e1; 
+}
+
+button { 
+  background: #60a5fa; 
+  color: white; 
+  cursor: pointer; 
+  transition: background 0.3s; 
+}
+
+button:hover { 
+  background:#748bb1; 
+}
+
+.task { 
+  margin: 8px 0; 
+  padding: 8px; 
+  border: 1px solid #e2e8f0; 
+  border-radius: 5px; 
+  background: #ffffff; 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+}
+
+.task span { 
+  flex: 1; 
+}
+
+.done { 
+  text-decoration: line-through; 
+  color: gray; 
+}
+
+.dashboard { 
+  margin-top: 30px; 
+  padding: 20px; 
+  border-radius: 12px; 
+  background: linear-gradient(135deg, #a7f3d0, #d8b4fe);  
+  display: flex;    
+  justify-content: space-around;  
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+  flex-wrap: wrap; 
+}
+
+.card { 
+  background: white; 
+  padding: 15px; 
+  border-radius: 10px; 
+  text-align: center; 
+  min-width: 120px; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+  margin: 5px; 
+}
+
+.card h3 { 
+  margin: 0; 
+  font-size: 14px; 
+  color: #555; 
+}
+
+.card p { 
+  font-size: 20px; 
+  font-weight: bold; 
+  color: #555; 
+}
+
+.chart-container { 
+  margin-top: 10px; 
+  display: flex; 
+  justify-content: center; 
+}
